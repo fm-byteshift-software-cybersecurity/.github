@@ -57,7 +57,8 @@ For collaboration requests, security research inquiries, repository access, or p
 **Fernando Magalhães**  
 CEO – FM ByteShift Software  
 ✉️ [contact@fmbyteshiftsoftware.com](mailto:contact@fmbyteshiftsoftware.com)  
-🌐 [fmbyteshiftsoftware.com](https://fmbyteshiftsoftware.com)
+🌐 [fmbyteshiftsoftware.com](https://fmbyteshiftsoftware.com)  
+🔐 [Cybersecurity Pain Intelligence](https://cybersecuritypainintelligence.com)
 
 ---
 
